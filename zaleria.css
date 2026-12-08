@@ -1,0 +1,27 @@
+.galeria{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 200px;
+    gap: 1rem;
+}
+
+.galeria figure{ margin: 0;}
+
+.galeria img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.destacada{ grid-column: span 2; }
+.alta{ grid-row: span 2; }
+
+body{
+    background-color: black;
+}
+
+h1{
+    justify-content: center;
+    color: aliceblue;
+}
+
